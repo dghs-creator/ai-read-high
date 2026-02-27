@@ -1,0 +1,2501 @@
+
+<!doctype html>
+<html lang="ko" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="생각하는 힘은 학생 안에 있다. AI는 그 힘을 꺼내는 도구일 뿐이다. 이 교재는 다양한 텍스트 유형을 통해 사고력과 문해력을 키우고, AI를 조력자로 활용하여 자립적 사고를 훈련하는 모듈형 자기주도 학습 워크북이다.">
+      
+      
+        <meta name="author" content="Created with EduFlow">
+      
+      
+      
+        <link rel="prev" href="../chapter20/">
+      
+      
+        <link rel="next" href="../chapter22/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.3">
+    
+    
+      
+        <title>정보의 교차 검증 — 무엇이 진짜인가 - AI와 함께하는 깊이 읽기</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+KR:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans KR";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#21" class="md-skip">
+          콘텐츠로 이동
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="상단/헤더">
+    <a href=".." title="AI와 함께하는 깊이 읽기" class="md-header__button md-logo" aria-label="AI와 함께하는 깊이 읽기" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AI와 함께하는 깊이 읽기
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              정보의 교차 검증 — 무엇이 진짜인가
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="다크 모드로 전환"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="다크 모드로 전환" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="라이트 모드로 전환"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="라이트 모드로 전환" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="검색" placeholder="검색" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="검색">
+        
+        <button type="reset" class="md-search__icon md-icon" title="지우기" aria-label="지우기" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            검색 초기화
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="탭" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 1 - [1권] Part 1. 출발선에 서기 — 깊이 읽기와 AI 활용의 기초
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter05/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 2 - [1권] Part 2. 모듈 1 — 신문·칼럼 읽기: 논리의 뼈대를 찾아라
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter09/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 3 - [1권] Part 3. 모듈 2 — 문학 텍스트 읽기: 해석의 무한한 문을 열다
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter14/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 4 - [2권] Part 4. 모듈 3 — 비문학·논설문 읽기: 주장의 무게를 재다
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../chapter19/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 5 - [2권] Part 5. 모듈 4 — 복합 텍스트 읽기: 조각들을 하나로 꿰다
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter23/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 6 - [2권] Part 6. 마무리 — 깊이 읽는 사람으로 살아가기
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="AI와 함께하는 깊이 읽기" class="md-nav__button md-logo" aria-label="AI와 함께하는 깊이 읽기" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AI와 함께하는 깊이 읽기
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 1 - [1권] Part 1. 출발선에 서기 — 깊이 읽기와 AI 활용의 기초
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 1 - [1권] Part 1. 출발선에 서기 — 깊이 읽기와 AI 활용의 기초
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    읽는다는 것, 다시 생각해보기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI는 내 생각의 거울이다
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    좋은 질문이 좋은 읽기를 만든다
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    깊이 읽기 5단계 로드맵
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 2 - [1권] Part 2. 모듈 1 — 신문·칼럼 읽기: 논리의 뼈대를 찾아라
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 2 - [1권] Part 2. 모듈 1 — 신문·칼럼 읽기: 논리의 뼈대를 찾아라
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    뉴스 한 줄에도 관점이 숨어 있다
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    칼럼의 논리 구조 해부하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    논리적 오류, 눈에 보이기 시작하다
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    미디어 리터러시 종합 실습 — 나만의 비평문 쓰기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 3 - [1권] Part 3. 모듈 2 — 문학 텍스트 읽기: 해석의 무한한 문을 열다
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 3 - [1권] Part 3. 모듈 2 — 문학 텍스트 읽기: 해석의 무한한 문을 열다
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    같은 작품, 다른 눈 — 해석은 하나가 아니다
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    행간을 읽는 기술 — 암시와 상징 탐색
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    인물의 내면으로 들어가기 — 서사 분석과 공감 읽기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    시 읽기의 즐거움 — 소리와 의미 사이에서
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter13/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    문학 종합 실습 — 나의 해석 에세이 쓰기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 4 - [2권] Part 4. 모듈 3 — 비문학·논설문 읽기: 주장의 무게를 재다
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 4 - [2권] Part 4. 모듈 3 — 비문학·논설문 읽기: 주장의 무게를 재다
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter14/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    주장과 근거, 분리해서 보기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    근거는 얼마나 믿을 수 있는가 — 신뢰성 평가
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    글에 쓰여 있지 않은 것을 읽다 — 추론과 전제 파악
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter17/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    반론을 예상하고 대응하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter18/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    비문학 종합 실습 — 논증 보고서 작성하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 5 - [2권] Part 5. 모듈 4 — 복합 텍스트 읽기: 조각들을 하나로 꿰다
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 5 - [2권] Part 5. 모듈 4 — 복합 텍스트 읽기: 조각들을 하나로 꿰다
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter19/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    글과 그래프가 만날 때 — 복합 텍스트 읽기의 기초
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter20/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    비교 읽기 — 같은 주제, 다른 장르의 텍스트를 나란히 놓다
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    정보의 교차 검증 — 무엇이 진짜인가
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    정보의 교차 검증 — 무엇이 진짜인가
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장에서 배우는 것
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💡 왜 이걸 배우나요?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 1: 교차 검증이란 무엇인가 🔍
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 2: 교차 검증의 세 가지 원칙 📐
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 3: 정보 충돌 시 판단 기준 — 신뢰도 위계 ⚖️
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-ai-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 4: AI 활용 이중 점검 — AI도 검증 대상이다 🤖
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔨 따라하기: 교차 검증 실습
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔨 따라하기: 교차 검증 실습">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 실습 주제
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-1-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: 서로 다른 주장 수집하기 (20분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: 교차 검증 기록 작성하기 (25분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-1-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: 1차 자료 추적하기 (20분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-ai-25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 4: AI에게 이중 점검하기 (25분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 5: 종합 판단 내리기 (20분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6-30" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 6: 가짜 뉴스 판별 도전 (30분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📝 전체 교차 검증 프로세스 정리
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚠️ 자주 하는 실수
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ✅ 스스로 점검하기
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="✅ 스스로 점검하기">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        기본 문제 📗
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        응용 문제 📘
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        심화 문제 📕
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 더 해보기
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔗 다음 장으로
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter22/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    통합적 사고의 완성 — 탐구 보고서 프로젝트
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 6 - [2권] Part 6. 마무리 — 깊이 읽는 사람으로 살아가기
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 6 - [2권] Part 6. 마무리 — 깊이 읽는 사람으로 살아가기
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter23/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    나의 읽기 여정 돌아보기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter24/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    내일도 깊이 읽기 — 나만의 읽기 루틴 만들기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장에서 배우는 것
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💡 왜 이걸 배우나요?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 1: 교차 검증이란 무엇인가 🔍
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 2: 교차 검증의 세 가지 원칙 📐
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 3: 정보 충돌 시 판단 기준 — 신뢰도 위계 ⚖️
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-ai-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 4: AI 활용 이중 점검 — AI도 검증 대상이다 🤖
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔨 따라하기: 교차 검증 실습
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔨 따라하기: 교차 검증 실습">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 실습 주제
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-1-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: 서로 다른 주장 수집하기 (20분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2-25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: 교차 검증 기록 작성하기 (25분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3-1-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: 1차 자료 추적하기 (20분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-ai-25" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 4: AI에게 이중 점검하기 (25분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-20" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 5: 종합 판단 내리기 (20분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6-30" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 6: 가짜 뉴스 판별 도전 (30분)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📝 전체 교차 검증 프로세스 정리
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚠️ 자주 하는 실수
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ✅ 스스로 점검하기
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="✅ 스스로 점검하기">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        기본 문제 📗
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        응용 문제 📘
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        심화 문제 📕
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 더 해보기
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔗 다음 장으로
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="21">제21장. 정보의 교차 검증 — 무엇이 진짜인가<a class="headerlink" href="#21" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>Part 5. 모듈 4 — 복합 텍스트 읽기: 조각들을 하나로 꿰다</strong>
+⏱️ 예상 소요 시간: 2시간 30분</p>
+</blockquote>
+<hr />
+<h2 id="_1">🎯 이 장에서 배우는 것<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 복수의 출처에서 얻은 정보를 <strong>교차 검증</strong>하는 세 가지 원칙을 설명하고 적용할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 정보가 서로 충돌할 때 <strong>판단 기준</strong>(신뢰도 위계)을 수립하여 결론을 내릴 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> AI에게 정보 확인을 요청하되, AI의 답변 자체도 <strong>비판적으로 평가</strong>하는 이중 점검을 수행할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 가짜 뉴스와 오정보를 구별하는 <strong>실전 판별 절차</strong>를 실행할 수 있다</li>
+</ul>
+<hr />
+<h2 id="_2">💡 왜 이걸 배우나요?<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p><strong>생각해보기 🤔</strong></p>
+<p>"카페인은 집중력을 높여준다"는 기사를 읽은 직후, "카페인은 불안과 불면을 유발한다"는 기사를 발견한 적이 있나요? 둘 다 '연구 결과'를 인용하고 있었다면, 여러분은 어느 쪽을 믿었나요?</p>
+</blockquote>
+<p>인터넷에는 매일 수억 개의 새로운 콘텐츠가 올라옵니다. 문제는 <strong>서로 모순되는 정보</strong>가 동시에 존재한다는 것입니다. 블로그 글, 뉴스 기사, 유튜브 영상, 심지어 AI의 답변까지 — 모두 자신이 옳다고 주장합니다.</p>
+<p>이때 우리에게 필요한 능력은 단순히 "많이 읽는 것"이 아니라, <strong>여러 조각을 비교하고 검증하여 진실에 가까운 결론을 도출하는 것</strong>입니다. 이것이 바로 <strong>교차 검증(Cross-verification)</strong>이며, 21세기를 살아가는 데 가장 핵심적인 리터러시(문해력) 기술입니다.</p>
+<hr />
+<h2 id="_3">📚 핵심 개념<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<h3 id="1">개념 1: 교차 검증이란 무엇인가 🔍<a class="headerlink" href="#1" title="Permanent link">&para;</a></h3>
+<p><strong>비유로 시작합시다.</strong></p>
+<p>형사가 사건을 수사할 때, 목격자 한 명의 진술만 듣고 결론을 내리지 않습니다. 여러 목격자의 진술을 비교하고, 물리적 증거와 대조하며, CCTV 영상까지 확인합니다. <strong>진술들이 일치하는 부분</strong>에서 사실을 찾아내는 것이죠. 정보를 읽을 때도 똑같은 원리를 적용해야 합니다.</p>
+<p><strong>정확한 정의:</strong></p>
+<blockquote>
+<p><strong>교차 검증(Cross-verification)</strong>이란 하나의 주장이나 정보에 대해 <strong>서로 독립적인 복수의 출처</strong>를 확인하여, 해당 정보의 정확성과 신뢰도를 평가하는 과정입니다.</p>
+</blockquote>
+<p><strong>예시로 확인:</strong></p>
+<p>"비타민 C가 감기를 예방한다"는 정보를 접했다고 가정해봅시다.</p>
+<ul>
+<li><strong>출처 A</strong> (건강 블로그): "비타민 C 1000mg을 매일 먹으면 감기에 안 걸립니다!"</li>
+<li><strong>출처 B</strong> (의학 저널 리뷰 논문): "비타민 C의 정기적 섭취는 감기 기간을 평균 8% 단축하나, 예방 효과는 제한적이다."</li>
+<li><strong>출처 C</strong> (세계보건기구 가이드라인): "균형 잡힌 식단을 통한 비타민 섭취를 권장하며, 고용량 보충제의 감기 예방 효과에 대한 근거는 불충분하다."</li>
+</ul>
+<p>세 출처를 비교하면, "완전히 예방한다"는 과장이고, "어느 정도 도움이 될 수 있다"가 더 정확한 결론임을 알 수 있습니다.</p>
+<hr />
+<h3 id="2">개념 2: 교차 검증의 세 가지 원칙 📐<a class="headerlink" href="#2" title="Permanent link">&para;</a></h3>
+<p>교차 검증을 체계적으로 수행하기 위한 세 가지 핵심 원칙이 있습니다.</p>
+<div class="mermaid">graph TD
+    A["🔍 교차 검증의 세 원칙"] --&gt; B["원칙 1&lt;br/&gt;출처 다양화"]
+    A --&gt; C["원칙 2&lt;br/&gt;1차 자료 추적"]
+    A --&gt; D["원칙 3&lt;br/&gt;전문가 합의 확인"]
+
+    B --&gt; B1["같은 유형의 출처가 아닌&lt;br/&gt;다른 성격의 출처를 찾는다"]
+    C --&gt; C1["'~에 따르면'의 원본을&lt;br/&gt;직접 확인한다"]
+    D --&gt; D1["개인 의견이 아닌&lt;br/&gt;학계·기관의 공식 입장을 확인한다"]</div>
+<p><strong>원칙 1 — 출처 다양화</strong></p>
+<p>같은 내용을 다루더라도 <strong>서로 다른 유형</strong>의 출처를 확인합니다.</p>
+<ul>
+<li>❌ 블로그 A + 블로그 B + 블로그 C (모두 같은 유형)</li>
+<li>✅ 뉴스 기사 + 학술 논문 + 공공기관 보고서 (다양한 유형)</li>
+</ul>
+<p><strong>원칙 2 — 1차 자료 추적</strong></p>
+<p>기사나 영상에서 "연구에 따르면..."이라고 할 때, 그 <strong>원래 연구(1차 자료)</strong>를 직접 찾아 확인합니다. 전달 과정에서 정보가 왜곡되는 경우가 매우 흔합니다.</p>
+<ul>
+<li><strong>1차 자료</strong>: 원본 연구 논문, 공식 통계 데이터, 법률 원문</li>
+<li><strong>2차 자료</strong>: 1차 자료를 해석·보도한 기사, 교과서, 리뷰 논문</li>
+<li><strong>3차 자료</strong>: 2차 자료를 다시 인용한 블로그, SNS 게시물</li>
+</ul>
+<blockquote>
+<p><strong>알아보기 📖</strong></p>
+<p>"한 연구에 따르면 초콜릿을 매일 먹으면 살이 빠진다"라는 뉴스가 2015년 전 세계에 퍼졌습니다. 하지만 이것은 과학 저널리스트 존 보핸넌이 <strong>미디어의 검증 부재를 폭로하기 위해</strong> 일부러 결함 있는 연구를 발표한 실험이었습니다. 1차 자료를 확인했다면, 실험 참가자가 15명에 불과하다는 것을 바로 알 수 있었을 것입니다.</p>
+</blockquote>
+<p><strong>원칙 3 — 전문가 합의 확인</strong></p>
+<p>개별 전문가 한 명의 의견보다 <strong>해당 분야 전문가 집단의 합의(consensus)</strong>를 확인합니다.</p>
+<ul>
+<li>개인 의사 1명의 주장 &lt; 의학회 공식 가이드라인</li>
+<li>과학자 1명의 논문 &lt; 메타분석(여러 연구를 종합한 분석)</li>
+<li>유명인의 추천 &lt; 규제기관(식약처, WHO 등)의 검토 결과</li>
+</ul>
+<hr />
+<h3 id="3">개념 3: 정보 충돌 시 판단 기준 — 신뢰도 위계 ⚖️<a class="headerlink" href="#3" title="Permanent link">&para;</a></h3>
+<p><strong>비유로 시작합시다.</strong></p>
+<p>법정에서 증거에도 "등급"이 있습니다. DNA 감정 결과는 목격자의 기억보다 신뢰도가 높고, 여러 목격자가 일치하는 진술은 한 명의 진술보다 무게감이 있죠. 정보의 세계에서도 이런 <strong>신뢰도의 위계(hierarchy)</strong>가 존재합니다.</p>
+<p><strong>정보 신뢰도 위계 피라미드:</strong></p>
+<div class="mermaid">graph TD
+    subgraph 피라미드["📊 정보 신뢰도 위계 (위로 갈수록 높음)"]
+        L1["🏆 5단계: 체계적 문헌 고찰 · 메타분석&lt;br/&gt;여러 연구를 종합적으로 분석한 결과"]
+        L2["🥈 4단계: 동료 심사를 거친 학술 논문&lt;br/&gt;전문가가 검증한 개별 연구"]
+        L3["🥉 3단계: 공공기관 · 국제기구 보고서&lt;br/&gt;WHO, 질병관리청, 통계청 등"]
+        L4["📰 2단계: 전문 언론 보도&lt;br/&gt;팩트체크를 거친 뉴스 기사"]
+        L5["💬 1단계: 개인 의견 · SNS · 블로그&lt;br/&gt;검증 절차 없는 개인 게시물"]
+    end
+
+    L1 --&gt; L2 --&gt; L3 --&gt; L4 --&gt; L5</div>
+<p><strong>판단 원칙:</strong></p>
+<p>정보가 충돌할 때, <strong>높은 단계의 출처가 낮은 단계보다 우선</strong>합니다. 단, 이것은 절대적 규칙이 아니라 <strong>출발점</strong>입니다. 높은 단계의 자료도 오래되었거나 이해관계가 있을 수 있으므로 항상 비판적 태도를 유지해야 합니다.</p>
+<blockquote>
+<p><strong>생각해보기 🤔</strong></p>
+<p>SNS에서 유명 인플루언서가 "이 건강식품이 암을 치료한다"고 주장하고, 국립암센터는 "해당 식품의 항암 효과는 과학적으로 입증되지 않았다"고 발표했습니다. 여러분은 어느 쪽을 따르겠습니까? 그 이유는 무엇인가요?</p>
+</blockquote>
+<hr />
+<h3 id="4-ai-ai">개념 4: AI 활용 이중 점검 — AI도 검증 대상이다 🤖<a class="headerlink" href="#4-ai-ai" title="Permanent link">&para;</a></h3>
+<p>AI(ChatGPT, Claude 등)는 강력한 정보 확인 도구이지만, <strong>AI의 답변 자체도 하나의 출처에 불과합니다.</strong> AI는 학습 데이터의 편향을 반영할 수 있고, 없는 정보를 그럴듯하게 지어내는 "환각(hallucination)" 현상을 보이기도 합니다.</p>
+<p><strong>이중 점검(Double-check) 프로세스:</strong></p>
+<div class="mermaid">flowchart LR
+    A["1️⃣ 정보 발견"] --&gt; B["2️⃣ AI에게&lt;br/&gt;사실 여부 질문"]
+    B --&gt; C["3️⃣ AI 답변의&lt;br/&gt;출처를 요청"]
+    C --&gt; D["4️⃣ 해당 출처를&lt;br/&gt;직접 확인"]
+    D --&gt; E["5️⃣ 출처가 실재하고&lt;br/&gt;내용이 일치하는가?"]
+    E --&gt;|"Yes"| F["✅ 잠정적으로 수용"]
+    E --&gt;|"No"| G["❌ 추가 검증 필요"]</div>
+<p><strong>AI에게 질문하는 효과적인 방법:</strong></p>
+<ul>
+<li>❌ "카페인은 몸에 좋아?" → 모호한 답변이 돌아옴</li>
+<li>✅ "카페인의 건강 효과에 대한 최신 메타분석 연구 결과를 알려줘. 출처도 함께 제시해줘." → 구체적이고 검증 가능한 답변</li>
+</ul>
+<p><strong>핵심: AI는 "검색 출발점"이지, "최종 결론"이 아닙니다.</strong></p>
+<hr />
+<h2 id="_4">🔨 따라하기: 교차 검증 실습<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<h3 id="_5">🎯 실습 주제<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
+<p>"하루 8잔의 물을 반드시 마셔야 한다"는 주장이 사실인지 교차 검증해봅시다.</p>
+<hr />
+<h3 id="step-1-20">Step 1: 서로 다른 주장 수집하기 (20분)<a class="headerlink" href="#step-1-20" title="Permanent link">&para;</a></h3>
+<p>아래 세 가지 텍스트를 읽어봅시다. (실제 수업에서는 직접 검색하여 찾습니다)</p>
+<p><strong>텍스트 A</strong> — 건강 매거진 기사</p>
+<blockquote>
+<p>"하루 8잔(약 2리터)의 물을 마시는 것은 건강의 기본입니다. 충분한 수분 섭취는 피부 미용, 다이어트, 독소 배출에 필수적입니다. 전문가들은 모든 사람에게 이 기준을 권장합니다."</p>
+</blockquote>
+<p><strong>텍스트 B</strong> — 의학 저널 리뷰 논문 요약</p>
+<blockquote>
+<p>"8×8 규칙(하루 8온스 잔 8개)의 과학적 근거를 추적한 결과, 이 권장량을 뒷받침하는 체계적 연구는 발견되지 않았다(Valtin, 2002). 건강한 성인의 수분 요구량은 체중, 활동량, 기후, 식단에 따라 크게 다르며, 음식에 포함된 수분도 총 섭취량에 포함된다."</p>
+</blockquote>
+<p><strong>텍스트 C</strong> — 국가 보건기관 가이드라인</p>
+<blockquote>
+<p>"일률적인 수분 섭취 권장량을 제시하기보다, 갈증에 따라 마시고, 소변 색이 옅은 노란색을 유지하는 것을 기준으로 삼을 것을 권고한다. 개인의 건강 상태와 환경에 따라 필요량이 달라진다."</p>
+</blockquote>
+<hr />
+<h3 id="step-2-25">Step 2: 교차 검증 기록 작성하기 (25분)<a class="headerlink" href="#step-2-25" title="Permanent link">&para;</a></h3>
+<p>아래 양식에 따라 각 텍스트의 정보를 정리합니다. 노트나 문서에 직접 작성해보세요.</p>
+<p><strong>교차 검증 기록 양식:</strong></p>
+<p>각 텍스트마다 다음 항목을 작성합니다.</p>
+<ul>
+<li><strong>출처 유형</strong>: (블로그/뉴스/학술지/공공기관 등)</li>
+<li><strong>핵심 주장</strong>: (한 문장으로 요약)</li>
+<li><strong>근거 제시 여부</strong>: (구체적 연구, 통계, 전문가 인용이 있는가?)</li>
+<li><strong>이해관계 가능성</strong>: (광고, 상품 판매, 특정 입장 홍보 등)</li>
+<li><strong>신뢰도 등급</strong>: (1~5단계 중 어디에 해당하는가?)</li>
+</ul>
+<p><strong>작성 예시 — 텍스트 A:</strong></p>
+<ul>
+<li><strong>출처 유형</strong>: 건강 매거진(대중 미디어)</li>
+<li><strong>핵심 주장</strong>: 모든 사람은 하루 8잔의 물을 마셔야 한다</li>
+<li><strong>근거 제시 여부</strong>: "전문가들"이라고만 언급, 구체적 연구나 이름 없음</li>
+<li><strong>이해관계 가능성</strong>: 건강 매거진은 독자의 관심을 끌어야 하므로 단순하고 강한 주장을 선호할 수 있음</li>
+<li><strong>신뢰도 등급</strong>: 2단계</li>
+</ul>
+<blockquote>
+<p><strong>직접 해보기 ✏️</strong></p>
+<p>텍스트 B와 텍스트 C에 대해서도 같은 양식으로 작성해보세요.</p>
+</blockquote>
+<hr />
+<h3 id="step-3-1-20">Step 3: 1차 자료 추적하기 (20분)<a class="headerlink" href="#step-3-1-20" title="Permanent link">&para;</a></h3>
+<p>텍스트 B에서 언급된 "Valtin, 2002"를 직접 찾아봅시다.</p>
+<p><strong>검색 방법:</strong>
+1. Google Scholar(scholar.google.com)에 접속
+2. 검색어: <code>Valtin 2002 water intake</code> 입력
+3. 논문 제목, 게재 학술지, 인용 횟수를 확인</p>
+<p>이 논문은 <strong>American Journal of Physiology</strong>에 게재되었으며, 2,000회 이상 인용된 영향력 있는 리뷰 논문입니다. 즉, <strong>1차 자료가 실재하며, 권위 있는 학술지에서 검증을 거쳤음</strong>을 확인할 수 있습니다.</p>
+<hr />
+<h3 id="step-4-ai-25">Step 4: AI에게 이중 점검하기 (25분)<a class="headerlink" href="#step-4-ai-25" title="Permanent link">&para;</a></h3>
+<p>이제 AI를 활용하여 추가 확인을 해봅시다.</p>
+<p><strong>프롬프트 예시 1 — 사실 확인:</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>&quot;하루에 반드시 물 8잔(2리터)을 마셔야 한다&quot;는 주장에 대한
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>과학적 근거가 있는지 알려줘.
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>관련 연구나 공식 가이드라인의 출처를 구체적으로 제시해줘.
+</span></code></pre></div>
+<p><strong>프롬프트 예시 2 — AI 답변 검증:</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>방금 네가 답변에서 언급한 [특정 연구/기관명]이 실제로 존재하는지,
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>그리고 네가 요약한 내용이 원문과 일치하는지 확인하고 싶어.
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>해당 자료를 직접 찾아볼 수 있는 URL이나 검색어를 알려줘.
+</span></code></pre></div>
+<p><strong>⚠️ 핵심 포인트:</strong> AI가 제시한 출처를 <strong>반드시 직접 검색</strong>하여 확인합니다. AI가 존재하지 않는 논문을 만들어내는 경우가 실제로 있습니다.</p>
+<hr />
+<h3 id="step-5-20">Step 5: 종합 판단 내리기 (20분)<a class="headerlink" href="#step-5-20" title="Permanent link">&para;</a></h3>
+<p>모든 검증 결과를 종합하여 결론을 작성합니다.</p>
+<p><strong>종합 판단 작성 양식:</strong></p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>[주제]: 하루 8잔 물 섭취 필수 여부
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>[출처 간 일치점]:
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>- 수분 섭취가 건강에 중요하다는 점은 모든 출처가 동의
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>[출처 간 차이점]:
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>- &quot;8잔&quot;이라는 구체적 숫자의 근거에 대해서는 의견이 갈림
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>- 텍스트 A만 &quot;모든 사람에게 동일&quot;하다고 주장
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>[가장 신뢰할 수 있는 결론]:
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>- &quot;하루 8잔&quot;은 과학적 근거가 불충분한 대중적 통념이다
+</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>- 수분 필요량은 개인차가 크며, 갈증과 소변 색을 기준으로 판단하는 것이 적절하다
+</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>
+</span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>[판단 근거]:
+</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a>- 신뢰도 4~5단계 출처(학술 리뷰, 보건기관)가 일관되게 
+</span><span id="__span-2-16"><a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a>  개인차를 강조하고 있음
+</span><span id="__span-2-17"><a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a>- 신뢰도 2단계 출처(매거진)만 단정적 주장을 하고 있음
+</span></code></pre></div>
+<hr />
+<h3 id="step-6-30">Step 6: 가짜 뉴스 판별 도전 (30분)<a class="headerlink" href="#step-6-30" title="Permanent link">&para;</a></h3>
+<p>아래 뉴스 헤드라인 중 신뢰할 수 있는 것과 의심해야 할 것을 구별해보세요.</p>
+<p><strong>헤드라인 1</strong>: "새로운 연구: 스마트폰 사용이 뇌 종양을 유발한다"
+<strong>헤드라인 2</strong>: "WHO, 스마트폰 전자파와 암 사이에 명확한 인과관계 없다고 발표"
+<strong>헤드라인 3</strong>: "충격! 의사들이 숨기는 암 치료법, 지금 공개합니다"</p>
+<p><strong>판별 체크리스트를 적용해봅시다:</strong></p>
+<p>각 헤드라인에 대해 다음을 확인합니다.</p>
+<ul>
+<li><strong>감정적 언어 사용</strong>: "충격!", "숨기는" 같은 자극적 표현이 있는가?</li>
+<li><strong>출처 명시</strong>: 구체적인 연구, 기관, 연구자가 언급되어 있는가?</li>
+<li><strong>전문가 합의와 일치</strong>: 해당 분야의 주류 학계 입장과 부합하는가?</li>
+<li><strong>다른 매체의 보도</strong>: 같은 내용을 신뢰할 수 있는 다른 매체도 보도했는가?</li>
+<li><strong>목적 의심</strong>: 클릭을 유도하거나 무언가를 판매하려는 의도가 보이는가?</li>
+</ul>
+<blockquote>
+<p><strong>정리하기 📌</strong></p>
+<p><strong>헤드라인 3</strong>은 가짜 뉴스의 전형적 특징을 모두 가지고 있습니다. 감정적 언어("충격!"), 음모론적 프레이밍("의사들이 숨기는"), 구체적 출처 부재가 명확한 경고 신호입니다. <strong>헤드라인 2</strong>는 구체적 기관(WHO)을 명시하고, 직접 확인이 가능하므로 상대적으로 신뢰도가 높습니다. <strong>헤드라인 1</strong>은 추가 확인이 필요합니다 — "새로운 연구"가 어디에 발표되었는지를 반드시 확인해야 합니다.</p>
+</blockquote>
+<hr />
+<h2 id="_6">📝 전체 교차 검증 프로세스 정리<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
+<div class="mermaid">flowchart TD
+    START["📰 정보를 접함"] --&gt; Q1["이 정보의 출처는&lt;br/&gt;무엇인가?"]
+    Q1 --&gt; Q2["신뢰도 위계에서&lt;br/&gt;몇 단계인가?"]
+    Q2 --&gt; Q3["다른 유형의 출처에서도&lt;br/&gt;같은 내용을 확인할 수 있는가?"]
+    Q3 --&gt;|"2개 이상 일치"| Q4["1차 자료(원본 연구)를&lt;br/&gt;직접 확인했는가?"]
+    Q3 --&gt;|"확인 불가 또는 상충"| DOUBT["⚠️ 판단 보류&lt;br/&gt;추가 검증 필요"]
+    Q4 --&gt; Q5["해당 분야 전문가 합의와&lt;br/&gt;일치하는가?"]
+    Q5 --&gt;|"Yes"| ACCEPT["✅ 잠정적으로 수용&lt;br/&gt;(새 증거가 나오면 수정)"]
+    Q5 --&gt;|"No"| DOUBT
+    DOUBT --&gt; AI["🤖 AI에게 추가 확인"]
+    AI --&gt; VERIFY["AI 답변의 출처를&lt;br/&gt;직접 확인"]
+    VERIFY --&gt; Q3</div>
+<hr />
+<h2 id="_7">⚠️ 자주 하는 실수<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h2>
+<p><strong>실수 1: "검색 첫 페이지 = 진실"이라고 생각하기</strong></p>
+<p>검색 결과 상위에 뜨는 것은 <strong>신뢰도가 높아서가 아니라 SEO(검색엔진최적화)를 잘해서</strong>인 경우가 많습니다. 광고성 콘텐츠가 학술 자료보다 상위에 노출되는 것은 흔한 일입니다. 항상 출처의 성격을 먼저 확인하세요.</p>
+<p><strong>실수 2: "많은 사람이 공유함 = 사실"이라고 믿기</strong></p>
+<p>SNS에서 수만 번 공유된 정보가 완전히 거짓인 경우는 매우 흔합니다. 2018년 MIT 연구에 따르면, <strong>거짓 뉴스는 진실보다 6배 더 빠르게 확산</strong>됩니다. 공유 횟수는 신뢰도의 지표가 아닙니다.</p>
+<p><strong>실수 3: AI의 자신감 있는 답변을 무비판적으로 수용하기</strong></p>
+<p>AI는 틀린 정보도 매우 확신에 찬 어조로 제시합니다. "~입니다"라고 단정적으로 말했다고 해서 사실인 것은 아닙니다. <strong>반드시 "그 정보의 출처는 무엇이니?"라고 되물어야 합니다.</strong></p>
+<p><strong>실수 4: 자신의 기존 믿음과 일치하는 정보만 수용하기</strong></p>
+<p>이것을 <strong>확증 편향(Confirmation Bias)</strong>이라고 합니다. "카페인이 좋다"고 믿고 싶으면, 카페인에 유리한 기사만 눈에 들어옵니다. 교차 검증은 <strong>자신의 믿음에 반하는 정보도 공정하게 검토</strong>할 때만 의미가 있습니다.</p>
+<hr />
+<h2 id="_8">✅ 스스로 점검하기<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
+<h3 id="_9">기본 문제 📗<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h3>
+<p><strong>1.</strong> 교차 검증의 세 가지 원칙을 각각 한 문장으로 설명해보세요.</p>
+<p><strong>2.</strong> 다음 중 신뢰도가 가장 높은 출처는 무엇인가요?
+- (가) 유명 유튜버의 건강 정보 영상
+- (나) 식품의약품안전처의 공식 발표
+- (다) 네이버 블로그의 체험 후기
+- (라) 인스타그램 광고 게시물</p>
+<p><strong>3.</strong> "1차 자료"와 "3차 자료"의 차이를 예시를 들어 설명해보세요.</p>
+<h3 id="_10">응용 문제 📘<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h3>
+<p><strong>4.</strong> 아래 상황에서 어떤 검증 단계를 거쳐야 하는지 순서대로 작성하세요.</p>
+<blockquote>
+<p>친구가 "바나나와 우유를 같이 먹으면 독이 된다"는 영상을 보내왔습니다.</p>
+</blockquote>
+<p><strong>5.</strong> AI에게 "지구 온난화는 사실인가?"라고 질문했을 때, AI의 답변을 평가하기 위해 추가로 어떤 질문을 해야 할지 2개 이상 작성해보세요.</p>
+<h3 id="_11">심화 문제 📕<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h3>
+<p><strong>6.</strong> 아래 두 기사 헤드라인이 동시에 존재할 때, 교차 검증 프로세스를 적용하여 결론을 도출하는 과정을 상세히 서술하세요.</p>
+<blockquote>
+<ul>
+<li>기사 A: "달걀을 매일 먹으면 심장병 위험이 30% 증가한다" (○○일보)</li>
+<li>기사 B: "달걀의 콜레스테롤, 심장병과 무관하다는 대규모 연구 발표" (△△과학뉴스)</li>
+</ul>
+<p><strong>정리하기 📌</strong></p>
+<ul>
+<li><strong>교차 검증</strong>은 복수의 독립적 출처를 비교하는 것</li>
+<li><strong>세 원칙</strong>: 출처 다양화, 1차 자료 추적, 전문가 합의 확인</li>
+<li><strong>신뢰도 위계</strong>: 메타분석 &gt; 학술 논문 &gt; 공공기관 보고서 &gt; 전문 언론 &gt; 개인 의견</li>
+<li><strong>AI 이중 점검</strong>: AI에게 물은 뒤, AI의 답변 출처를 직접 확인</li>
+<li>가장 중요한 태도: <strong>"정말 그런가?"라고 한 번 더 묻는 습관</strong></li>
+</ul>
+</blockquote>
+<hr />
+<h2 id="_12">🚀 더 해보기<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h2>
+<p><strong>도전 1: 나만의 교차 검증 실습</strong> 🏋️</p>
+<p>최근 SNS나 뉴스에서 본 건강·과학 관련 정보 하나를 골라, 이 장에서 배운 전체 프로세스(Step 1~5)를 적용하여 교차 검증 보고서를 작성해보세요.</p>
+<p><strong>도전 2: 팩트체크 사이트 탐험</strong> 🌐</p>
+<p>다음 팩트체크 전문 사이트를 방문하여, 최근 검증된 사례 하나를 읽고 "어떤 검증 방법을 사용했는지"를 분석해보세요.
+- SNU 팩트체크 (factcheck.snu.ac.kr)
+- JTBC 팩트체크</p>
+<p><strong>도전 3: AI 환각 현상 실험</strong> 🤖</p>
+<p>AI에게 일부러 모호한 주제(예: "2024년 노벨 물리학상 수상자의 주요 업적")를 질문한 뒤, AI가 제시하는 정보를 하나하나 검증해보세요. AI가 사실과 다른 정보를 생성하는 경우를 발견할 수 있습니다.</p>
+<hr />
+<h2 id="_13">🔗 다음 장으로<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h2>
+<p>이 장에서 우리는 <strong>여러 출처의 정보를 비교하고 검증하는 방법</strong>을 배웠습니다. 무엇이 진짜인지 판단하기 위해 출처를 다양화하고, 1차 자료를 추적하며, 전문가 합의를 확인하는 세 가지 원칙을 실습했습니다.</p>
+<p>다음 장에서는 이렇게 검증된 정보들을 바탕으로 <strong>자신만의 해석과 주장을 구성하는 방법</strong> — 즉, 조각들을 하나의 완성된 그림으로 꿰어내는 종합적 읽기 전략을 다룹니다. 정보를 모으는 것에서 한 걸음 더 나아가, <strong>나만의 결론을 만들어내는</strong> 단계로 넘어갑시다. 📖➡️</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  맨위로
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.indexes", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\ud074\ub9bd\ubcf4\ub4dc\uc5d0 \ubcf5\uc0ac\ub428", "clipboard.copy": "\ud074\ub9bd\ubcf4\ub4dc\ub85c \ubcf5\uc0ac", "search.result.more.one": "\uc774 \ubb38\uc11c\uc5d0\uc11c 1\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.more.other": "\uc774 \ubb38\uc11c\uc5d0\uc11c #\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.none": "\uac80\uc0c9\uc5b4\uc640 \uc77c\uce58\ud558\ub294 \ubb38\uc11c\uac00 \uc5c6\uc2b5\ub2c8\ub2e4", "search.result.one": "1\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.other": "#\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.placeholder": "\uac80\uc0c9\uc5b4\ub97c \uc785\ub825\ud558\uc138\uc694", "search.result.term.missing": "\ud3ec\ud568\ub418\uc9c0 \uc54a\uc740 \uac80\uc0c9\uc5b4", "select.version": "\ubc84\uc804 \uc120\ud0dd"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+        <script src="../javascripts/title-link.js"></script>
+      
+    
+  </body>
+</html>

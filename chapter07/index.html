@@ -1,0 +1,2604 @@
+
+<!doctype html>
+<html lang="ko" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="생각하는 힘은 학생 안에 있다. AI는 그 힘을 꺼내는 도구일 뿐이다. 이 교재는 다양한 텍스트 유형을 통해 사고력과 문해력을 키우고, AI를 조력자로 활용하여 자립적 사고를 훈련하는 모듈형 자기주도 학습 워크북이다.">
+      
+      
+        <meta name="author" content="Created with EduFlow">
+      
+      
+      
+        <link rel="prev" href="../chapter06/">
+      
+      
+        <link rel="next" href="../chapter08/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.3">
+    
+    
+      
+        <title>논리적 오류, 눈에 보이기 시작하다 - AI와 함께하는 깊이 읽기</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Noto+Sans+KR:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Noto Sans KR";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#chapter-7" class="md-skip">
+          콘텐츠로 이동
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="상단/헤더">
+    <a href=".." title="AI와 함께하는 깊이 읽기" class="md-header__button md-logo" aria-label="AI와 함께하는 깊이 읽기" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AI와 함께하는 깊이 읽기
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              논리적 오류, 눈에 보이기 시작하다
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="다크 모드로 전환"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="다크 모드로 전환" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="deep-purple"  aria-label="라이트 모드로 전환"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="라이트 모드로 전환" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="검색" placeholder="검색" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="검색">
+        
+        <button type="reset" class="md-search__icon md-icon" title="지우기" aria-label="지우기" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            검색 초기화
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="탭" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 1 - [1권] Part 1. 출발선에 서기 — 깊이 읽기와 AI 활용의 기초
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../chapter05/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 2 - [1권] Part 2. 모듈 1 — 신문·칼럼 읽기: 논리의 뼈대를 찾아라
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter09/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 3 - [1권] Part 3. 모듈 2 — 문학 텍스트 읽기: 해석의 무한한 문을 열다
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter14/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 4 - [2권] Part 4. 모듈 3 — 비문학·논설문 읽기: 주장의 무게를 재다
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter19/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 5 - [2권] Part 5. 모듈 4 — 복합 텍스트 읽기: 조각들을 하나로 꿰다
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../chapter23/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Part 6 - [2권] Part 6. 마무리 — 깊이 읽는 사람으로 살아가기
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="네비게이션" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="AI와 함께하는 깊이 읽기" class="md-nav__button md-logo" aria-label="AI와 함께하는 깊이 읽기" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AI와 함께하는 깊이 읽기
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 1 - [1권] Part 1. 출발선에 서기 — 깊이 읽기와 AI 활용의 기초
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 1 - [1권] Part 1. 출발선에 서기 — 깊이 읽기와 AI 활용의 기초
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    읽는다는 것, 다시 생각해보기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AI는 내 생각의 거울이다
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    좋은 질문이 좋은 읽기를 만든다
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    깊이 읽기 5단계 로드맵
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 2 - [1권] Part 2. 모듈 1 — 신문·칼럼 읽기: 논리의 뼈대를 찾아라
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 2 - [1권] Part 2. 모듈 1 — 신문·칼럼 읽기: 논리의 뼈대를 찾아라
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    뉴스 한 줄에도 관점이 숨어 있다
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    칼럼의 논리 구조 해부하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    논리적 오류, 눈에 보이기 시작하다
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    논리적 오류, 눈에 보이기 시작하다
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장에서 배우는 것
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💡 왜 이걸 배우나요?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-hasty-generalization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 1: 성급한 일반화 (Hasty Generalization)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-straw-man-fallacy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 2: 허수아비 공격 (Straw Man Fallacy)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-ad-hominem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 3: 인신공격 (Ad Hominem)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-circular-reasoning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 4: 순환논증 (Circular Reasoning)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-false-dilemma" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 5: 거짓 딜레마 (False Dilemma)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔨 따라하기: 칼럼 속 논리적 오류 찾기 + AI 검증
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔨 따라하기: 칼럼 속 논리적 오류 찾기 + AI 검증">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: 먼저 혼자 읽고 밑줄 긋기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: 오류 이름 붙이기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: 정답 확인
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 4: AI에게 검증받기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 5: AI 답변 해석하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 6: 오류 없이 다시 쓰기
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📝 전체 정리 코드 (오류 탐지 보조 도구)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚠️ 자주 하는 실수
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ✅ 스스로 점검하기
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="✅ 스스로 점검하기">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        기본 문제
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        응용 문제
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정답
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 더 해보기
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🚀 더 해보기">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        도전 과제 ①: 오류 수집 일지 만들기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        도전 과제 ②: 오류 있는 글 → 오류 없는 글로 변환
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        도전 과제 ③: AI 교차 검증
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔗 다음 장으로
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    미디어 리터러시 종합 실습 — 나만의 비평문 쓰기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 3 - [1권] Part 3. 모듈 2 — 문학 텍스트 읽기: 해석의 무한한 문을 열다
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 3 - [1권] Part 3. 모듈 2 — 문학 텍스트 읽기: 해석의 무한한 문을 열다
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    같은 작품, 다른 눈 — 해석은 하나가 아니다
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    행간을 읽는 기술 — 암시와 상징 탐색
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    인물의 내면으로 들어가기 — 서사 분석과 공감 읽기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    시 읽기의 즐거움 — 소리와 의미 사이에서
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter13/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    문학 종합 실습 — 나의 해석 에세이 쓰기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 4 - [2권] Part 4. 모듈 3 — 비문학·논설문 읽기: 주장의 무게를 재다
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 4 - [2권] Part 4. 모듈 3 — 비문학·논설문 읽기: 주장의 무게를 재다
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter14/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    주장과 근거, 분리해서 보기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    근거는 얼마나 믿을 수 있는가 — 신뢰성 평가
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter16/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    글에 쓰여 있지 않은 것을 읽다 — 추론과 전제 파악
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter17/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    반론을 예상하고 대응하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter18/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    비문학 종합 실습 — 논증 보고서 작성하기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 5 - [2권] Part 5. 모듈 4 — 복합 텍스트 읽기: 조각들을 하나로 꿰다
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 5 - [2권] Part 5. 모듈 4 — 복합 텍스트 읽기: 조각들을 하나로 꿰다
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter19/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    글과 그래프가 만날 때 — 복합 텍스트 읽기의 기초
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter20/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    비교 읽기 — 같은 주제, 다른 장르의 텍스트를 나란히 놓다
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter21/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    정보의 교차 검증 — 무엇이 진짜인가
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter22/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    통합적 사고의 완성 — 탐구 보고서 프로젝트
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 6 - [2권] Part 6. 마무리 — 깊이 읽는 사람으로 살아가기
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Part 6 - [2권] Part 6. 마무리 — 깊이 읽는 사람으로 살아가기
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter23/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    나의 읽기 여정 돌아보기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../chapter24/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    내일도 깊이 읽기 — 나만의 읽기 루틴 만들기
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="목차">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      목차
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🎯 이 장에서 배우는 것
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        💡 왜 이걸 배우나요?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📚 핵심 개념
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📚 핵심 개념">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-hasty-generalization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 1: 성급한 일반화 (Hasty Generalization)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-straw-man-fallacy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 2: 허수아비 공격 (Straw Man Fallacy)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-ad-hominem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 3: 인신공격 (Ad Hominem)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-circular-reasoning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 4: 순환논증 (Circular Reasoning)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-false-dilemma" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        개념 5: 거짓 딜레마 (False Dilemma)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔨 따라하기: 칼럼 속 논리적 오류 찾기 + AI 검증
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔨 따라하기: 칼럼 속 논리적 오류 찾기 + AI 검증">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 1: 먼저 혼자 읽고 밑줄 긋기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 2: 오류 이름 붙이기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 3: 정답 확인
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-4-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 4: AI에게 검증받기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-5-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 5: AI 답변 해석하기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#step-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step 6: 오류 없이 다시 쓰기
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📝 전체 정리 코드 (오류 탐지 보조 도구)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚠️ 자주 하는 실수
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ✅ 스스로 점검하기
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="✅ 스스로 점검하기">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        기본 문제
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        응용 문제
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        정답
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚀 더 해보기
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🚀 더 해보기">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        도전 과제 ①: 오류 수집 일지 만들기
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        도전 과제 ②: 오류 있는 글 → 오류 없는 글로 변환
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        도전 과제 ③: AI 교차 검증
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔗 다음 장으로
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="chapter-7">Chapter 7. 논리적 오류, 눈에 보이기 시작하다<a class="headerlink" href="#chapter-7" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>Part 2 — 모듈 1: 신문·칼럼 읽기 — 논리의 뼈대를 찾아라</strong></p>
+</blockquote>
+<hr />
+<h2 id="_1">🎯 이 장에서 배우는 것<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<ul class="task-list">
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 일상과 텍스트에서 자주 등장하는 5가지 논리적 오류를 정확히 식별할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 오류가 포함된 주장이 왜 설득력이 떨어지는지 근거를 들어 설명할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> AI와 함께 텍스트 속 논리적 오류를 점검하고, 자신의 판단을 검증할 수 있다</li>
+<li class="task-list-item"><label class="task-list-control"><input type="checkbox" disabled/><span class="task-list-indicator"></span></label> 오류가 포함된 문장을 오류 없이 다시 작성할 수 있다</li>
+</ul>
+<hr />
+<h2 id="_2">💡 왜 이걸 배우나요?<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p><strong>생각해보기 🤔</strong></p>
+<p>다음 세 문장을 읽고, "뭔가 이상한데…" 하는 느낌이 드는 것에 ✔ 해보세요.</p>
+<ol>
+<li>"이 건강식품은 유명 연예인 A도 먹고 있으니까 효과가 있을 거야."</li>
+<li>"SNS에서 1만 명이 '좋아요'를 눌렀으니까 이 정보는 사실이야."</li>
+<li>"넌 아직 고등학생이잖아. 사회 문제에 대해 뭘 알겠어?"</li>
+</ol>
+<p>→ 세 문장 모두 <strong>논리적 오류</strong>가 숨어 있습니다.</p>
+</blockquote>
+<p>우리는 하루에도 수십 번 누군가의 주장을 접합니다. 뉴스 기사, 유튜브 댓글, 광고 카피, 친구와의 대화까지. 이때 "말은 그럴듯한데 논리가 빈약한" 주장을 걸러내지 못하면, 잘못된 정보를 그대로 받아들이게 됩니다.</p>
+<p><strong>논리적 오류(Logical Fallacy)</strong> 를 배우면 두 가지 능력이 생깁니다.</p>
+<ul>
+<li><strong>방패</strong>: 남의 글에서 허점을 빠르게 발견할 수 있다</li>
+<li><strong>무기</strong>: 내 글에서 같은 실수를 미리 제거할 수 있다</li>
+</ul>
+<p>6장에서 "전제 → 근거 → 결론"이라는 논리의 뼈대를 찾는 법을 배웠다면, 이번 장에서는 <strong>뼈대가 어디서 부러져 있는지</strong> 진단하는 법을 배웁니다.</p>
+<hr />
+<h2 id="_3">📚 핵심 개념<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p>이번 장에서 집중할 오류는 <strong>5가지</strong>입니다. 각 오류를 <strong>비유 → 정의 → 예시</strong> 3단계로 익혀봅시다.</p>
+<hr />
+<h3 id="1-hasty-generalization">개념 1: 성급한 일반화 (Hasty Generalization)<a class="headerlink" href="#1-hasty-generalization" title="Permanent link">&para;</a></h3>
+<p><strong>① 비유로 시작</strong></p>
+<p>사과 한 상자에서 위에 있는 사과 두 개만 맛본 뒤 "이 상자 사과는 전부 달다!"고 선언하는 것과 같습니다. 아래쪽에는 신 사과가 잔뜩 있을 수 있죠.</p>
+<p><strong>② 정확한 정의</strong></p>
+<blockquote>
+<p><strong>성급한 일반화</strong>란, 적은 수의 사례나 편향된 경험만으로 전체에 대한 결론을 내리는 오류입니다.</p>
+</blockquote>
+<p><strong>③ 예시로 확인</strong></p>
+<ul>
+<li>"내 주변 세 명이 그 학원 별로라고 했어. 그 학원은 진짜 별로야." → 세 명의 의견만으로 학원 전체를 평가</li>
+<li>"요즘 뉴스에 청소년 범죄 기사가 많으니까 청소년 범죄가 급증하고 있다." → 보도 빈도 ≠ 실제 통계</li>
+</ul>
+<blockquote>
+<p><strong>알아보기 📌</strong></p>
+<p>성급한 일반화를 피하려면? → "<strong>얼마나 많은 사례를 확인했는가?</strong>", "<strong>반대 사례는 없는가?</strong>"를 스스로에게 물어보세요.</p>
+</blockquote>
+<hr />
+<h3 id="2-straw-man-fallacy">개념 2: 허수아비 공격 (Straw Man Fallacy)<a class="headerlink" href="#2-straw-man-fallacy" title="Permanent link">&para;</a></h3>
+<p><strong>① 비유로 시작</strong></p>
+<p>격투기 선수가 실제 상대와 싸우지 않고, 자기가 만든 <strong>짚으로 된 허수아비</strong>를 때려눕힌 뒤 "나 이겼다!"고 외치는 모습을 상상해 보세요.</p>
+<p><strong>② 정확한 정의</strong></p>
+<blockquote>
+<p><strong>허수아비 공격</strong>이란, 상대의 주장을 실제보다 과장하거나 왜곡한 뒤, 그 왜곡된 버전을 공격하는 오류입니다.</p>
+</blockquote>
+<p><strong>③ 예시로 확인</strong></p>
+<ul>
+<li>
+<p>A: "학교 급식에 채식 메뉴를 <strong>하나 추가</strong>하면 좋겠어."
+  B: "그러니까 넌 학생들 <strong>전부 채식</strong>시키자는 거지? 그건 말도 안 돼."
+  → B는 A의 주장을 '전부 채식'으로 부풀려서 공격</p>
+</li>
+<li>
+<p>칼럼 예시: "정부가 게임 이용 시간 가이드라인을 제시하자, 한 논평가는 '정부가 국민의 여가까지 통제하려 한다'고 비판했다." → 가이드라인 ≠ 전면 통제</p>
+</li>
+</ul>
+<blockquote>
+<p><strong>생각해보기 🤔</strong></p>
+<p>허수아비 공격을 당했을 때 가장 좋은 대응은? → "제 주장은 ○○이지, △△가 아닙니다."처럼 <strong>원래 주장을 정확히 재진술</strong>하는 것입니다.</p>
+</blockquote>
+<hr />
+<h3 id="3-ad-hominem">개념 3: 인신공격 (Ad Hominem)<a class="headerlink" href="#3-ad-hominem" title="Permanent link">&para;</a></h3>
+<p><strong>① 비유로 시작</strong></p>
+<p>축구 경기에서 공을 빼앗으려 하지 않고, 선수의 <strong>다리를 걸어 넘어뜨리는</strong> 반칙과 같습니다. 공(= 주장)이 아니라 사람을 공격하는 것이죠.</p>
+<p><strong>② 정확한 정의</strong></p>
+<blockquote>
+<p><strong>인신공격</strong>이란, 상대의 주장 자체를 반박하는 대신, 주장하는 사람의 성격·배경·자격 등을 공격해서 주장을 무력화하려는 오류입니다.</p>
+</blockquote>
+<p><strong>③ 예시로 확인</strong></p>
+<ul>
+<li>"넌 수학 성적이 낮잖아. 네가 무슨 통계를 알아?" → 성적과 통계 해석 능력은 별개</li>
+<li>"그 교수는 A 정당을 지지하니까 그 연구 결과는 못 믿어." → 연구 결과는 데이터로 판단해야 함</li>
+</ul>
+<div class="mermaid">flowchart LR
+    A["상대의 주장"] --&gt;|정상적 반박| B["주장의 근거를 분석"]
+    A --&gt;|인신공격 ❌| C["주장하는 사람을 공격"]
+    style C fill:#ffcccc,stroke:#cc0000
+    style B fill:#ccffcc,stroke:#009900</div>
+<hr />
+<h3 id="4-circular-reasoning">개념 4: 순환논증 (Circular Reasoning)<a class="headerlink" href="#4-circular-reasoning" title="Permanent link">&para;</a></h3>
+<p><strong>① 비유로 시작</strong></p>
+<p>"이 문은 왜 잠겨 있어?" — "잠겨 있으니까." 질문에 대한 답이 질문을 되풀이할 뿐, 새로운 정보가 전혀 없습니다. 다람쥐가 쳇바퀴를 도는 것처럼 같은 자리를 맴돌죠.</p>
+<p><strong>② 정확한 정의</strong></p>
+<blockquote>
+<p><strong>순환논증</strong>이란, 결론을 뒷받침해야 할 근거가 사실상 결론을 다른 말로 반복하고 있는 오류입니다.</p>
+</blockquote>
+<p><strong>③ 예시로 확인</strong></p>
+<ul>
+<li>"이 책은 베스트셀러야. 왜냐하면 가장 많이 팔린 책이니까." → '베스트셀러 = 가장 많이 팔린 책'이므로 같은 말 반복</li>
+<li>"운동은 건강에 좋다. 건강에 좋은 활동이 운동이기 때문이다."</li>
+</ul>
+<blockquote>
+<p><strong>알아보기 📌</strong></p>
+<p>순환논증을 잡아내는 팁: 결론 부분과 근거 부분을 <strong>나란히 놓고</strong> 읽어보세요. 내용이 거의 같다면 순환논증입니다.</p>
+</blockquote>
+<hr />
+<h3 id="5-false-dilemma">개념 5: 거짓 딜레마 (False Dilemma)<a class="headerlink" href="#5-false-dilemma" title="Permanent link">&para;</a></h3>
+<p><strong>① 비유로 시작</strong></p>
+<p>레스토랑 메뉴판에 수십 가지 요리가 있는데, 누군가 "스테이크 아니면 나가"라고 말하는 상황입니다. 실제로는 다른 선택지가 많은데 <strong>둘 중 하나만</strong> 고르라고 강요하는 것이죠.</p>
+<p><strong>② 정확한 정의</strong></p>
+<blockquote>
+<p><strong>거짓 딜레마</strong>란, 실제로는 여러 선택지가 존재하는데 마치 두 가지(또는 극단적인 소수) 선택지만 있는 것처럼 제시하는 오류입니다.</p>
+</blockquote>
+<p><strong>③ 예시로 확인</strong></p>
+<ul>
+<li>"공부를 포기하든지, 게임을 완전히 끊든지 둘 중 하나 해." → 시간 배분 조정이라는 중간 선택지 존재</li>
+<li>"이 정책에 찬성하지 않으면, 넌 국민의 안전에 관심이 없는 거야." → 찬성/무관심이 아닌 '조건부 찬성', '대안 제시' 등 다양한 입장이 가능</li>
+</ul>
+<div class="mermaid">flowchart TD
+    Q["문제 상황"] --&gt; A["선택지 A&lt;br&gt;(극단 1)"]
+    Q --&gt; B["선택지 B&lt;br&gt;(극단 2)"]
+    Q --&gt; C["선택지 C ✨"]
+    Q --&gt; D["선택지 D ✨"]
+    Q --&gt; E["선택지 E ✨"]
+    style A fill:#ffcccc
+    style B fill:#ffcccc
+    style C fill:#ccffcc
+    style D fill:#ccffcc
+    style E fill:#ccffcc</div>
+<blockquote>
+<p>🟢 초록색 선택지들이 거짓 딜레마에서 <strong>숨겨진 대안</strong>입니다.</p>
+</blockquote>
+<hr />
+<blockquote>
+<p><strong>정리하기 📋 — 5가지 오류 한눈에 보기</strong></p>
+<ul>
+<li><strong>성급한 일반화</strong>: 적은 사례 → 전체 결론 (사과 상자 비유)</li>
+<li><strong>허수아비 공격</strong>: 상대 주장 왜곡 후 공격 (짚 인형 비유)</li>
+<li><strong>인신공격</strong>: 주장 대신 사람 공격 (반칙 비유)</li>
+<li><strong>순환논증</strong>: 결론 = 근거, 같은 말 반복 (쳇바퀴 비유)</li>
+<li><strong>거짓 딜레마</strong>: 선택지를 인위적으로 두 개로 축소 (메뉴판 비유)</li>
+</ul>
+</blockquote>
+<hr />
+<h2 id="ai">🔨 따라하기: 칼럼 속 논리적 오류 찾기 + AI 검증<a class="headerlink" href="#ai" title="Permanent link">&para;</a></h2>
+<p>다음은 가상의 독자 투고문입니다. 이 글에서 논리적 오류를 찾아보고, AI에게 검증받는 과정을 함께 해봅시다.</p>
+<blockquote>
+<p><strong>📰 독자 투고문 (가상)</strong></p>
+<p><em>"교복 자율화를 반대합니다. 제 친구 둘은 사복을 입은 날 수업에 집중을 못했습니다. </em><em>사복을 입으면 학생들은 전부 공부를 안 하게 됩니다.</em><em> 자율화를 주장하는 학생회장은 평소에 패션에만 관심이 많은 애라 </em><em>그 의견은 믿을 수 없습니다.</em><em> 게다가 학생회장은 '선택의 폭을 넓히자'고 했지만, 결국 </em><em>교복을 완전히 없애자는 뜻</em><em>이잖아요. </em><em>교복을 유지하든지, 학교 질서가 무너지든지</em><em> 둘 중 하나입니다. 교복이 좋은 이유는 </em><em>교복이 학교에 적합한 옷이기 때문입니다.</em><em>"</em></p>
+</blockquote>
+<hr />
+<h3 id="step-1">Step 1: 먼저 혼자 읽고 밑줄 긋기<a class="headerlink" href="#step-1" title="Permanent link">&para;</a></h3>
+<p>글을 천천히 읽으며, "논리가 이상하다"고 느끼는 <strong>문장 단위</strong>에 번호를 매겨 보세요. 최소 3개 이상 찾아보는 것을 목표로 합니다.</p>
+<hr />
+<h3 id="step-2">Step 2: 오류 이름 붙이기<a class="headerlink" href="#step-2" title="Permanent link">&para;</a></h3>
+<p>찾은 문장 옆에 오류 이름을 적어봅시다. 아래는 예시입니다.</p>
+<ul>
+<li><strong>"친구 둘이 집중을 못했으므로 전부 공부를 안 하게 된다"</strong> → ❓ 어떤 오류일까요?</li>
+<li><strong>"학생회장은 패션에만 관심이 많은 애라 의견을 믿을 수 없다"</strong> → ❓</li>
+<li><strong>"선택의 폭을 넓히자 = 교복을 완전히 없애자"</strong> → ❓</li>
+<li><strong>"교복 유지 vs 학교 질서 붕괴"</strong> → ❓</li>
+<li><strong>"교복이 좋은 이유는 교복이 학교에 적합한 옷이기 때문"</strong> → ❓</li>
+</ul>
+<hr />
+<h3 id="step-3">Step 3: 정답 확인<a class="headerlink" href="#step-3" title="Permanent link">&para;</a></h3>
+<ul>
+<li>문장 ①: <strong>성급한 일반화</strong> — 친구 2명의 경험으로 "전부"를 단정</li>
+<li>문장 ②: <strong>인신공격</strong> — 학생회장의 취미를 근거로 주장 자체를 무시</li>
+<li>문장 ③: <strong>허수아비 공격</strong> — "선택의 폭 확대"를 "교복 폐지"로 왜곡</li>
+<li>문장 ④: <strong>거짓 딜레마</strong> — 교복 유지 또는 질서 붕괴, 두 가지만 제시</li>
+<li>문장 ⑤: <strong>순환논증</strong> — "좋은 이유 = 적합한 옷" → 같은 말 반복</li>
+</ul>
+<hr />
+<h3 id="step-4-ai">Step 4: AI에게 검증받기<a class="headerlink" href="#step-4-ai" title="Permanent link">&para;</a></h3>
+<p>이제 AI(ChatGPT, Claude 등)에게 내 분석을 점검받아 봅시다. 아래 프롬프트를 복사해서 사용하세요.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>아래는 학생이 쓴 독자 투고문입니다. 나는 이 글에서 논리적 오류 5개를 찾았습니다.
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>내가 찾은 오류가 맞는지 확인해 주고, 혹시 놓친 오류나 더 정확한 분류가 있다면 알려주세요.
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>[투고문 전체 붙여넣기]
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>내가 찾은 오류:
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>1. &quot;친구 둘 → 전부&quot; : 성급한 일반화
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>2. &quot;학생회장은 패션에 관심이 많으니 못 믿어&quot; : 인신공격
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>3. &quot;선택의 폭 확대 → 교복 폐지&quot; : 허수아비 공격
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>4. &quot;교복 유지 vs 질서 붕괴&quot; : 거짓 딜레마
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>5. &quot;교복이 좋은 이유 = 적합한 옷&quot; : 순환논증
+</span></code></pre></div>
+<hr />
+<h3 id="step-5-ai">Step 5: AI 답변 해석하기<a class="headerlink" href="#step-5-ai" title="Permanent link">&para;</a></h3>
+<p>AI의 답변을 읽을 때 주의할 점:</p>
+<ul>
+<li>AI가 <strong>"맞습니다"</strong> 라고 하더라도 → <strong>왜</strong> 맞는지 설명 부분을 꼭 읽으세요</li>
+<li>AI가 <strong>추가 오류</strong>를 제시하면 → 해당 문장을 다시 읽고, 납득이 가는지 스스로 판단하세요</li>
+<li>AI가 <strong>다른 분류 이름</strong>을 제안하면(예: "피장파장의 오류") → 정의를 비교해서 어느 쪽이 더 적절한지 생각해 보세요</li>
+</ul>
+<blockquote>
+<p><strong>알아보기 📌</strong></p>
+<p>AI도 틀릴 수 있습니다. AI의 답변은 <strong>"참고 의견"</strong> 이지 <strong>"정답"</strong> 이 아닙니다. 최종 판단은 항상 여러분의 몫입니다.</p>
+</blockquote>
+<hr />
+<h3 id="step-6">Step 6: 오류 없이 다시 쓰기<a class="headerlink" href="#step-6" title="Permanent link">&para;</a></h3>
+<p>이번에는 투고문의 핵심 주장(교복 자율화 반대)은 유지하되, <strong>논리적 오류를 모두 제거</strong>한 버전을 써봅시다.</p>
+<blockquote>
+<p><strong>✏️ 다시 쓰기 예시</strong></p>
+<p><em>"교복 자율화를 신중히 검토해야 합니다. 2023년 ○○교육연구소 설문에 따르면, 사복 자율화를 시행한 학교 중 40%에서 수업 집중도가 다소 낮아졌다는 보고가 있습니다. 물론 학생의 선택권 확대도 중요한 가치이므로, '요일별 사복의 날' 같은 절충안을 먼저 시범 운영한 뒤 효과를 평가하는 방안을 제안합니다."</em></p>
+</blockquote>
+<p><strong>무엇이 달라졌나요?</strong></p>
+<ul>
+<li>친구 2명이 아니라 <strong>조사 데이터</strong>를 근거로 제시 → 성급한 일반화 해소</li>
+<li>학생회장 개인을 공격하지 않음 → 인신공격 해소</li>
+<li>상대 주장을 왜곡하지 않음 → 허수아비 공격 해소</li>
+<li>"유지 vs 붕괴"가 아닌 <strong>절충안</strong> 제시 → 거짓 딜레마 해소</li>
+<li>결론과 다른 독립적 근거 사용 → 순환논증 해소</li>
+</ul>
+<hr />
+<h2 id="_4">📝 전체 정리 코드 (오류 탐지 보조 도구)<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<p>AI에게 논리적 오류를 점검받을 때 활용할 수 있는 프롬프트 템플릿입니다.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>[역할 설정]
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>너는 논리학 전문가야. 아래 텍스트에서 논리적 오류를 찾아줘.
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>[분석 대상 텍스트]
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>(여기에 분석할 글을 붙여넣기)
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>[출력 형식]
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>각 오류마다 다음 형식으로 답해줘:
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>- 해당 문장 인용
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>- 오류 이름
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>- 왜 오류인지 한 줄 설명
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>- 오류 없이 고친 문장
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>
+</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>[추가 요청]
+</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>내가 놓쳤을 수 있는 오류가 있다면 알려줘.
+</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>오류가 아닌 부분을 오류라고 잘못 판단한 게 있다면 그것도 지적해줘.
+</span></code></pre></div>
+<blockquote>
+<p>이 프롬프트는 어떤 AI 도구에서든 복사해서 바로 사용할 수 있습니다.</p>
+</blockquote>
+<hr />
+<h2 id="_5">⚠️ 자주 하는 실수<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+<p><strong>실수 1: "감정적 표현 = 논리적 오류"로 착각하기</strong></p>
+<p>"이건 정말 화가 나는 일이다"는 감정의 표현이지, 그 자체가 논리적 오류는 아닙니다. 감정 표현이 <strong>근거 대신 사용될 때</strong>만 오류가 됩니다. 예: "이건 화나는 일이니까 틀린 거야" — 이것은 <strong>감정에 호소하는 오류</strong>입니다.</p>
+<p><strong>실수 2: 하나의 문장에 오류가 하나만 있다고 생각하기</strong></p>
+<p>한 문장 안에 <strong>두 가지 이상의 오류</strong>가 겹칠 수 있습니다. 예: "모든 학생이 그렇게 생각하는데(성급한 일반화), 넌 반대하는 거면 학교를 그만두는 게 낫겠다(거짓 딜레마)." — 항상 복합 오류의 가능성을 열어두세요.</p>
+<p><strong>실수 3: 오류를 찾는 것에만 집중하고, "왜 오류인지" 설명을 빼먹기</strong></p>
+<p>"이건 인신공격이다!"라고 이름만 붙이면 절반만 한 것입니다. <strong>왜 이것이 인신공격인지</strong>(= 주장이 아닌 사람을 공격하고 있기 때문에) 한 문장으로 설명할 수 있어야 진짜로 이해한 것입니다.</p>
+<p><strong>실수 4: 상대 의견에 동의하지 않는다고 무조건 "오류"로 분류하기</strong></p>
+<p>"나와 다른 의견 = 논리적 오류"가 아닙니다. 근거가 충분하고 논리 구조가 타당하다면, 내 의견과 달라도 오류가 아닙니다. <strong>결론이 아니라 논증 과정</strong>을 봐야 합니다.</p>
+<hr />
+<h2 id="_6">✅ 스스로 점검하기<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
+<h3 id="_7">기본 문제<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h3>
+<p>다음 각 문장이 어떤 논리적 오류에 해당하는지 골라 보세요.</p>
+<p><strong>Q1.</strong> "내가 아는 외국인 세 명이 다 매운 음식을 못 먹어. 외국인은 매운 음식을 못 먹는 거야."</p>
+<p>→ 오류 이름: <strong><em>_</em></strong><strong><em>_</em></strong>_</p>
+<p><strong>Q2.</strong> "A 후보가 복지 예산을 늘리자고? 그러면 나라 재정이 완전히 파탄 나겠네."</p>
+<p>→ 오류 이름: <strong><em>_</em></strong><strong><em>_</em></strong>_</p>
+<p><strong>Q3.</strong> "이 영화가 명작인 이유는, 정말 훌륭한 영화이기 때문이야."</p>
+<p>→ 오류 이름: <strong><em>_</em></strong><strong><em>_</em></strong>_</p>
+<hr />
+<h3 id="_8">응용 문제<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h3>
+<p><strong>Q4.</strong> 아래 문단에서 오류를 <strong>모두</strong> 찾고, 각각의 오류 이름과 이유를 쓰세요.</p>
+<blockquote>
+<p><em>"동물실험을 반대하는 사람들은 결국 인간의 건강 따위는 신경 쓰지 않는 거다. 우리 이모도 동물실험 덕분에 병이 나았는데, 동물실험은 무조건 필요하다. 동물실험을 금지하면 의학 발전이 완전히 멈출 것이다."</em></p>
+</blockquote>
+<hr />
+<h3 id="_9">정답<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Q1</strong>: 성급한 일반화 — 3명의 사례로 전체 외국인에 대해 단정</li>
+<li><strong>Q2</strong>: 허수아비 공격 — "복지 예산 확대"를 "재정 파탄"으로 과장</li>
+<li><strong>Q3</strong>: 순환논증 — "명작 = 훌륭한 영화"로 같은 말 반복</li>
+<li><strong>Q4 풀이</strong>:</li>
+<li>"건강 따위는 신경 쓰지 않는 거다" → <strong>허수아비 공격</strong> (반대 입장을 "인간 건강 무시"로 왜곡)</li>
+<li>"이모도 나았는데, 무조건 필요하다" → <strong>성급한 일반화</strong> (개인 경험 한 건으로 "무조건" 판단)</li>
+<li>"금지하면 의학 발전이 완전히 멈출 것" → <strong>거짓 딜레마</strong> (동물실험 유지 vs 의학 발전 중단이라는 양자택일 제시. 대안적 연구 방법 등 중간 선택지 무시)</li>
+</ul>
+<hr />
+<h2 id="_10">🚀 더 해보기<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h2>
+<h3 id="1">도전 과제 ①: 오류 수집 일지 만들기<a class="headerlink" href="#1" title="Permanent link">&para;</a></h3>
+<p>이번 주 동안 뉴스, SNS, 광고, 일상 대화에서 논리적 오류가 포함된 표현을 <strong>최소 3개</strong> 수집해 보세요. 각각에 대해 아래 형식으로 기록합니다.</p>
+<ul>
+<li><strong>출처</strong>: (어디서 발견했는지)</li>
+<li><strong>원문</strong>: (해당 문장)</li>
+<li><strong>오류 이름</strong>: (5가지 중 어떤 오류인지)</li>
+<li><strong>이유</strong>: (왜 오류인지 한 줄 설명)</li>
+</ul>
+<hr />
+<h3 id="2">도전 과제 ②: 오류 있는 글 → 오류 없는 글로 변환<a class="headerlink" href="#2" title="Permanent link">&para;</a></h3>
+<p>아래 문단을 논리적 오류 없이 다시 써보세요. 핵심 주장(SNS 실명제 찬성)은 유지합니다.</p>
+<blockquote>
+<p><em>"SNS 실명제를 반대하는 사람들은 악플을 달 자유를 원하는 거잖아. 내 친구 한 명도 익명으로 악플 받고 힘들어했으니까 익명 댓글은 전부 나쁘다. 실명제를 하든지, 사이버 폭력이 영원히 계속되든지 선택해야 한다."</em></p>
+</blockquote>
+<hr />
+<h3 id="3-ai">도전 과제 ③: AI 교차 검증<a class="headerlink" href="#3-ai" title="Permanent link">&para;</a></h3>
+<p>도전 과제 ①에서 수집한 오류 3개를 AI에게 제시하고, "내 분류가 정확한지 점검해줘"라고 요청해 보세요. AI의 피드백과 나의 판단이 다른 부분이 있다면, 왜 다른지 한 문장으로 정리해 보세요.</p>
+<hr />
+<h2 id="_11">🔗 다음 장으로<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h2>
+<p>이번 장에서 우리는 <strong>다른 사람의 글</strong>에서 논리적 오류를 찾는 눈을 훈련했습니다.</p>
+<p>다음 장(Chapter 8)에서는 시선을 <strong>안으로</strong> 돌립니다. 칼럼의 논리 구조를 분석한 뒤, 그 뼈대를 참고해서 <strong>자기 의견을 논리적으로 구성하는 짧은 글</strong>을 직접 써보는 연습을 합니다. 오류를 "찾는" 능력이 오류를 "피하는" 능력으로 이어지는 순간입니다.</p>
+<blockquote>
+<p><strong>핵심 요약 🧠</strong></p>
+<ul>
+<li><strong>성급한 일반화</strong>: 적은 사례 → 전체 결론 ❌</li>
+<li><strong>허수아비 공격</strong>: 상대 주장 왜곡 후 공격 ❌</li>
+<li><strong>인신공격</strong>: 사람 공격으로 주장 무력화 ❌</li>
+<li><strong>순환논증</strong>: 결론 = 근거 (같은 말 반복) ❌</li>
+<li><strong>거짓 딜레마</strong>: 선택지를 인위적으로 축소 ❌</li>
+<li><strong>AI 활용법</strong>: 내가 찾은 오류를 AI에게 점검받되, 최종 판단은 내가 한다</li>
+</ul>
+</blockquote>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  맨위로
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.indexes", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate", "toc.follow"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\ud074\ub9bd\ubcf4\ub4dc\uc5d0 \ubcf5\uc0ac\ub428", "clipboard.copy": "\ud074\ub9bd\ubcf4\ub4dc\ub85c \ubcf5\uc0ac", "search.result.more.one": "\uc774 \ubb38\uc11c\uc5d0\uc11c 1\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.more.other": "\uc774 \ubb38\uc11c\uc5d0\uc11c #\uac1c\uc758 \uac80\uc0c9 \uacb0\uacfc \ub354 \ubcf4\uae30", "search.result.none": "\uac80\uc0c9\uc5b4\uc640 \uc77c\uce58\ud558\ub294 \ubb38\uc11c\uac00 \uc5c6\uc2b5\ub2c8\ub2e4", "search.result.one": "1\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.other": "#\uac1c\uc758 \uc77c\uce58\ud558\ub294 \ubb38\uc11c", "search.result.placeholder": "\uac80\uc0c9\uc5b4\ub97c \uc785\ub825\ud558\uc138\uc694", "search.result.term.missing": "\ud3ec\ud568\ub418\uc9c0 \uc54a\uc740 \uac80\uc0c9\uc5b4", "select.version": "\ubc84\uc804 \uc120\ud0dd"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+        <script src="../javascripts/title-link.js"></script>
+      
+    
+  </body>
+</html>
